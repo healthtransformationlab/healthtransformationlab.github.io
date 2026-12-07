@@ -273,11 +273,19 @@ footer p{max-width:60em;margin-bottom:10px}
         <li><b>Book and ride:</b> scheduling and ride servers book the slot she picks and Medicaid's transport to it.</li>
         <li><b>Dispute:</b> a claims server reads the denial and its deadline; the agent drafts the appeal, and sends it only after she approves.</li>
       </ul>
+      <p><b>The tools, by section.</b> Today's doctor finder offers <code>find_doctor</code> and <code>find_insurance_plan</code>, for medical care only. The proposed equivalents:</p>
+      <ul>
+        <li><b>Oral Health:</b> <code>find_dentist</code>, <code>find_dental_plan</code>, <code>check_dental_benefits</code>, <code>find_low_cost_dental</code>, <code>find_urgent_dental</code>, <code>book_dental_visit</code>, <code>appeal_dental_denial</code>.</li>
+        <li><b>Medical Care:</b> <code>find_doctor</code>, <code>find_insurance_plan</code>, <code>check_benefits</code>, <code>find_financial_assistance</code>, <code>find_urgent_care</code>, <code>book_appointment</code>, <code>dispute_bill</code>.</li>
+        <li><b>Mental Health:</b> <code>find_crisis_support</code> (first, every time: the 988 Lifeline), <code>find_therapist</code>, <code>find_prescriber</code>, <code>check_behavioral_benefits</code>, <code>find_low_cost_counseling</code>, <code>book_intake</code>, <code>appeal_behavioral_denial</code>.</li>
+        <li><b>Shared:</b> <code>check_eligibility</code>, <code>book_ride</code>, <code>request_records</code>, <code>track_deadline</code>.</li>
+      </ul>
       <p>Pieces exist today for finding doctors and reading your own records and claims. We found nothing yet for dental networks, booking from live slots, Medicaid rides or appeals. AccessBench would test agents in a practice world of synthetic servers: did she get a real, accessible slot, were urgent signs caught, were the facts right, and did the agent ask before acting?</p>
       <p class="note">A proposal: nothing here is built or measured yet. Products are named only as their own public pages describe them.</p>
       <div class="buttons">
         <a class="btn primary" href="access-bench/agents/" target="_blank" rel="noopener">View the agents pitch</a>
         <a class="btn" href="https://github.com/healthtransformationlab/health-transformation-lab-nlp/blob/main/docs/access_agents/full_text_and_notes.md" target="_blank" rel="noopener">Read with speaker notes</a>
+        <a class="btn" href="https://github.com/healthtransformationlab/health-transformation-lab-nlp/blob/main/docs/access_agents/tools.md" target="_blank" rel="noopener">The tools</a>
       </div>
     </div>
     <a href="access-bench/agents/" target="_blank" rel="noopener"><img src="img/access_agents_deck_cover.png" alt="AccessBench prong 2 pitch cover: A good answer tells you what to do. An agent could help you do it." width="960" height="540"></a>
