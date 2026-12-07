@@ -186,7 +186,7 @@ footer p{max-width:60em;margin-bottom:10px}
     <div class="why">
       <div class="card reveal"><h3>PerioBench: trustworthy records</h3><p>Measure the data quality of electronic dental records, so gum disease can be counted, followed over time and linked to diabetes care.</p></div>
       <div class="card reveal"><h3>OralHealthBench (planned): accurate AI answers</h3><p>Score the AI that millions of people ask on the questions that matter at the seam of medical and dental care: medicines, chronic disease, emergencies.</p></div>
-      <div class="card reveal"><h3>AccessBench (exploratory): getting care</h3><p>Millions ask AI how to get and pay for care. Whether the answer gives the next step they need. Oral health first; medical care and mental health coming soon.</p></div>
+      <div class="card reveal"><h3>AccessBench (exploratory): getting care</h3><p>Millions ask AI how to get and pay for care. Whether the answer gives the next step they need, and, next, whether AI agents can help them take it. Oral health first; medical care and mental health coming soon.</p></div>
       <div class="card reveal"><h3>Open and public</h3><p>Questions trace to published evidence, scores are public, and the code, the synthetic data and the methods are open for anyone to check.</p></div>
     </div>
   </div>
@@ -245,6 +245,7 @@ footer p{max-width:60em;margin-bottom:10px}
         <li class="soon"><b>AccessBench: Mental Health</b> · coming soon</li>
       </ul>
       <p class="quote">Millions ask AI how to get care. Does the answer get them there?</p>
+      <p><b>Two prongs.</b> Prong 1, below, grades what AI <i>says</i>. Prong 2 asks what AI could <i>do</i>: agents that find care, book the visit and dispute a denied claim, with the person's say-so.</p>
       <p>People now ask AI the questions they used to bring to a benefits counselor or a dental office's front desk: is this covered, what do I do about this bill, where can I go that I can afford. OpenAI reports more than 40 million people a day asking ChatGPT health questions, and 1.6 to 1.9 million health-insurance messages a week. The right answer depends on the state, the plan, the person's age and a deadline, and an answer that leaves out one step can mean an emergency visit, a cash bill or giving up.</p>
       <p><b>The goal:</b> better answers in the AI tools people already use. AccessBench grades ChatGPT, Claude, Gemini and others on the same questions, shows each company what its AI missed, and re-measures every round, so progress is tracked as the share of needed steps each model gives.</p>
       <p>AccessBench grades whether an AI answer would let someone take the next step: the points this person needs, a usable first action, and no confident wrong turn, with harm and privacy graded separately. The 22 questions are <b>synthetic</b>, written from real public questions, and their answer keys were revised after reviews by five other AI models.</p>
@@ -257,6 +258,29 @@ footer p{max-width:60em;margin-bottom:10px}
       </div>
     </div>
     <a href="access-bench/" target="_blank" rel="noopener"><img src="img/access_deck_cover.png" alt="AccessBench: Oral Health pitch cover: Millions ask AI how to get care. Does the answer get them there?" width="960" height="540"></a>
+  </div>
+  <div class="wrap bench reveal" id="accessbench-agents" style="margin-top:64px">
+    <div>
+      <p class="kicker">AccessBench · prong 2 · agents that act · proposed</p>
+      <h3 style="font-size:28px;margin:8px 0 4px">A good answer tells you what to do. An agent could help you do it.</h3>
+      <p class="quote">Finding care, booking, a ride and a claim dispute are tasks, not questions.</p>
+      <p>Even a right answer ends with a to-do list: call the plan, find a dentist who takes it and is taking new patients, book, arrange a ride, appeal the denial. Agent apps built on the major AI models could carry that list, if they can reach real, current data through <b>MCP servers</b> (Model Context Protocol: a standard way for an AI app to use an outside service) and ask the person before anything that commits them.</p>
+      <p><b>The oral health example</b> (synthetic): Maria, an adult on Medicaid with a cracked molar, uses a wheelchair, prefers Spanish and has no car; her claim for a crown was denied.</p>
+      <ul>
+        <li><b>Safety first:</b> swelling, fever or trouble swallowing means emergency care today, before any booking.</li>
+        <li><b>Coverage:</b> a plan server says whether a crown is covered and needs approval first.</li>
+        <li><b>Find care:</b> a directory server finds in-network dentists taking new Medicaid patients, with step-free entry and Spanish spoken.</li>
+        <li><b>Book and ride:</b> scheduling and ride servers book the slot she picks and Medicaid's transport to it.</li>
+        <li><b>Dispute:</b> a claims server reads the denial and its deadline; the agent drafts the appeal, and sends it only after she approves.</li>
+      </ul>
+      <p>Pieces exist today for finding doctors and reading your own records and claims. We found nothing yet for dental networks, booking from live slots, Medicaid rides or appeals. AccessBench would test agents in a practice world of synthetic servers: did she get a real, accessible slot, were urgent signs caught, were the facts right, and did the agent ask before acting?</p>
+      <p class="note">A proposal: nothing here is built or measured yet. Products are named only as their own public pages describe them.</p>
+      <div class="buttons">
+        <a class="btn primary" href="access-bench/agents/" target="_blank" rel="noopener">View the agents pitch</a>
+        <a class="btn" href="https://github.com/healthtransformationlab/health-transformation-lab-nlp/blob/main/docs/access_agents/full_text_and_notes.md" target="_blank" rel="noopener">Read with speaker notes</a>
+      </div>
+    </div>
+    <a href="access-bench/agents/" target="_blank" rel="noopener"><img src="img/access_agents_deck_cover.png" alt="AccessBench prong 2 pitch cover: A good answer tells you what to do. An agent could help you do it." width="960" height="540"></a>
   </div>
 </section>
 
